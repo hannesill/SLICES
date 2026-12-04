@@ -9,6 +9,7 @@
   <img src="https://img.shields.io/badge/PyTorch-2.0+-e07c24?style=flat-square&logo=pytorch" alt="PyTorch 2.0+"/>
   <img src="https://img.shields.io/badge/config-Hydra-89b4fa?style=flat-square" alt="Hydra"/>
   <img src="https://img.shields.io/badge/license-MIT-green?style=flat-square" alt="MIT license"/>
+  <a href="https://arxiv.org/abs/2611.18868"><img src="https://img.shields.io/badge/arXiv-2611.18868-b31b1b?style=flat-square" alt="arXiv 2611.18868"/></a>
 </p>
 
 <p align="center">
@@ -29,8 +30,9 @@ how do **MAE**, **JEPA**, and **contrastive learning** differ?
 ## Status
 
 - Master's thesis benchmark code is public. The benchmark is also described in
-  an ML4H 2026 proceedings paper; see [Citation](#citation). The exact code,
-  results, and paper source for that paper are on the tag
+  an ML4H 2026 proceedings paper ([arXiv](https://arxiv.org/abs/2611.18868));
+  see [Citation](#citation). The exact code, results, and paper source for that
+  paper are on the tag
   [`ml4h-2026`](https://github.com/hannesill/SLICES/tree/ml4h-2026).
 - The frozen thesis metric export is bundled at
   `results/slices-thesis-v1/`, with three diagnostic packages next to it.
@@ -354,7 +356,8 @@ If you use SLICES, please cite the ML4H 2026 paper (metadata in
   series    = {Proceedings of Machine Learning Research},
   volume    = {346},
   publisher = {PMLR},
-  year      = {2026}
+  year      = {2026},
+  url       = {https://arxiv.org/abs/2611.18868}
 }
 ```
 
